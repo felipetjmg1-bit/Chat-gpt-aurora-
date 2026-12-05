@@ -21,6 +21,8 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 pip install -r requirements.txt
+# Dependência necessária somente para executar os testes:
+python -m pip install pytest
 ```
 Configure a chave no ambiente local. Não cole a chave em arquivos versionados:
 ```bash
@@ -38,8 +40,10 @@ Explique soberania digital em linguagem simples.
 A aplicação encaminha a mensagem e o histórico limitado ao modelo configurado. A resposta depende da disponibilidade, credenciais, políticas e comportamento da API externa.
 
 ## Testes
+O pacote `requirements.txt` instala as dependências de execução. Para rodar os testes em um ambiente novo, instale `pytest` com o comando acima.
+
 ```bash
-pytest
+python -m pytest
 ```
 
 ## Segurança, privacidade e limitações
